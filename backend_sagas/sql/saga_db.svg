@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="274 65 650 302" width="376px" height="237px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="396" y1="210" x2="406" y2="210" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="534" y1="197" x2="544" y2="197" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="406" y1="210" x2="534" y2="197" style="stroke:#cb0;stroke-width:1;"/>
+   <line x1="403.5" y1="210" x2="399.96446609407" y2="213.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="403.5" y1="210" x2="399.96446609407" y2="206.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="539" y1="197" x2="535.46446609407" y2="200.53553390593" style="stroke:#cb0;stroke-width:2;"/>
+   <line x1="539" y1="197" x2="535.46446609407" y2="193.46446609407" style="stroke:#cb0;stroke-width:2;"/>
+   <rect width="107" height="20" x="289" y="80" style="fill:#007;stroke:black;"/>
+   <text width="107" height="20" x="294" y="94" style="fill:#fff;" font-family="Arial" font-size="16px"> peliculas</text>
+   <rect width="107" height="20" x="289" y="100" style="fill:#aea;stroke:black;"/>
+   <text width="107" height="20" x="294" y="114" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="107" height="20" x="289" y="120" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="294" y="134" style="fill:black;" font-family="Arial" font-size="16px">titulo</text>
+   <rect width="107" height="20" x="289" y="140" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="294" y="154" style="fill:black;" font-family="Arial" font-size="16px">duracion</text>
+   <rect width="107" height="20" x="289" y="160" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="294" y="174" style="fill:black;" font-family="Arial" font-size="16px">fecha_estreno</text>
+   <rect width="107" height="20" x="289" y="180" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="294" y="194" style="fill:black;" font-family="Arial" font-size="16px">recaudacion</text>
+   <rect width="107" height="20" x="289" y="200" style="fill:none;stroke:black;"/>
+   <text width="107" height="20" x="294" y="214" style="fill:black;" font-family="Arial" font-size="16px">saga_id</text>
+   <rect width="91" height="20" x="544" y="167" style="fill:#007;stroke:black;"/>
+   <text width="91" height="20" x="549" y="181" style="fill:#fff;" font-family="Arial" font-size="16px"> sagas</text>
+   <rect width="91" height="20" x="544" y="187" style="fill:#aea;stroke:black;"/>
+   <text width="91" height="20" x="549" y="201" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="91" height="20" x="544" y="207" style="fill:none;stroke:black;"/>
+   <text width="91" height="20" x="549" y="221" style="fill:black;" font-family="Arial" font-size="16px">nombre</text>
+   <rect width="91" height="20" x="544" y="227" style="fill:none;stroke:black;"/>
+   <text width="91" height="20" x="549" y="241" style="fill:black;" font-family="Arial" font-size="16px">descripcion</text>
+   <rect width="91" height="20" x="544" y="247" style="fill:none;stroke:black;"/>
+   <text width="91" height="20" x="549" y="261" style="fill:black;" font-family="Arial" font-size="16px">fecha_inicio</text>
+   <rect width="91" height="20" x="544" y="267" style="fill:none;stroke:black;"/>
+   <text width="91" height="20" x="549" y="281" style="fill:black;" font-family="Arial" font-size="16px">activa</text>
+</svg>
